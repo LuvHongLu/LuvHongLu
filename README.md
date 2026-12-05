@@ -1,3 +1,4 @@
+<img width="735" height="439" alt="hong lu (1)" src="https://github.com/user-attachments/assets/0b5f20b2-e708-4cbf-beb1-31c480dce07d" />
 
 <div align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
